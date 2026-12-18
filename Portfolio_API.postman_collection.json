@@ -1,0 +1,211 @@
+{
+  "info": {
+    "name": "JyPortfolio API",
+    "description": "REST API collection for Jaymie Margaret Tuble Portfolio CMS. Test with XAMPP at http://localhost/JyPortfolio/api.php",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Full Portfolio & Settings",
+      "item": [
+        {
+          "name": "Get Full Portfolio Bundle",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost/JyPortfolio/api.php?resource=all",
+              "protocol": "http",
+              "host": ["localhost"],
+              "path": ["JyPortfolio", "api.php"],
+              "query": [{ "key": "resource", "value": "all" }]
+            }
+          }
+        },
+        {
+          "name": "Get All Site Settings",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost/JyPortfolio/api.php?resource=settings",
+              "protocol": "http",
+              "host": ["localhost"],
+              "path": ["JyPortfolio", "api.php"],
+              "query": [{ "key": "resource", "value": "settings" }]
+            }
+          }
+        },
+        {
+          "name": "Update Site Setting",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"hero_role\": \"Web and database developer\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost/JyPortfolio/api.php?resource=settings",
+              "protocol": "http",
+              "host": ["localhost"],
+              "path": ["JyPortfolio", "api.php"],
+              "query": [{ "key": "resource", "value": "settings" }]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Projects",
+      "item": [
+        {
+          "name": "Get All Projects",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost/JyPortfolio/api.php?resource=projects",
+              "protocol": "http",
+              "host": ["localhost"],
+              "path": ["JyPortfolio", "api.php"],
+              "query": [{ "key": "resource", "value": "projects" }]
+            }
+          }
+        },
+        {
+          "name": "Create Project",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Sample Project\",\n  \"description\": \"Sample project description.\",\n  \"language\": \"PHP\",\n  \"tech_stack\": \"PHP, MySQL\",\n  \"updated_label\": \"Dec 2026\",\n  \"code_url\": \"https://github.com/JyMargaret\",\n  \"sort_order\": 5,\n  \"is_active\": 1\n}"
+            },
+            "url": {
+              "raw": "http://localhost/JyPortfolio/api.php?resource=projects",
+              "protocol": "http",
+              "host": ["localhost"],
+              "path": ["JyPortfolio", "api.php"],
+              "query": [{ "key": "resource", "value": "projects" }]
+            }
+          }
+        },
+        {
+          "name": "Update Project",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"description\": \"Updated project description.\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost/JyPortfolio/api.php?resource=projects&id=1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "path": ["JyPortfolio", "api.php"],
+              "query": [
+                { "key": "resource", "value": "projects" },
+                { "key": "id", "value": "1" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Delete Project",
+          "request": {
+            "method": "DELETE",
+            "url": {
+              "raw": "http://localhost/JyPortfolio/api.php?resource=projects&id=5",
+              "protocol": "http",
+              "host": ["localhost"],
+              "path": ["JyPortfolio", "api.php"],
+              "query": [
+                { "key": "resource", "value": "projects" },
+                { "key": "id", "value": "5" }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Skills, Education & Experience",
+      "item": [
+        {
+          "name": "Get Skills",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost/JyPortfolio/api.php?resource=skills",
+              "protocol": "http",
+              "host": ["localhost"],
+              "path": ["JyPortfolio", "api.php"],
+              "query": [{ "key": "resource", "value": "skills" }]
+            }
+          }
+        },
+        {
+          "name": "Get Education",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost/JyPortfolio/api.php?resource=education",
+              "protocol": "http",
+              "host": ["localhost"],
+              "path": ["JyPortfolio", "api.php"],
+              "query": [{ "key": "resource", "value": "education" }]
+            }
+          }
+        },
+        {
+          "name": "Get Experience",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost/JyPortfolio/api.php?resource=experience",
+              "protocol": "http",
+              "host": ["localhost"],
+              "path": ["JyPortfolio", "api.php"],
+              "query": [{ "key": "resource", "value": "experience" }]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Messages",
+      "item": [
+        {
+          "name": "Get Messages",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost/JyPortfolio/api.php?resource=messages",
+              "protocol": "http",
+              "host": ["localhost"],
+              "path": ["JyPortfolio", "api.php"],
+              "query": [{ "key": "resource", "value": "messages" }]
+            }
+          }
+        },
+        {
+          "name": "Submit Contact Message",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Test Visitor\",\n  \"email\": \"visitor@example.com\",\n  \"message\": \"Hello Jaymie!\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost/JyPortfolio/api.php?resource=messages",
+              "protocol": "http",
+              "host": ["localhost"],
+              "path": ["JyPortfolio", "api.php"],
+              "query": [{ "key": "resource", "value": "messages" }]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
