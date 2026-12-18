@@ -169,7 +169,7 @@ $projects = $db->query("SELECT * FROM projects ORDER BY sort_order ASC, id ASC")
 </div>
 
 <div class="card">
-    <div class="card-title">Projects List (Arrangable)</div>
+    <div class="card-title">Projects List (Arrangeable)</div>
 
     <div class="table-responsive">
         <table class="data-table">
